@@ -20,3 +20,13 @@ venv/
 # Ignore OS files
 .DS_Store
 Thumbs.db
+
+# Ignore model files
+*.pth
+
+# Ignore videos
+*.mp4
+
+# Ignore outputs
+simulation_output/
+Results/
