@@ -1,0 +1,19 @@
+EVALUATION RESULTS
+==================================================
+Mean IoU:          0.3542
+Mean Dice:         0.5092
+Pixel Accuracy:    0.7290
+==================================================
+
+Per-Class IoU:
+----------------------------------------
+  Background          : 0.4478
+  Trees               : 0.4154
+  Lush Bushes         : 0.3649
+  Dry Grass           : 0.4701
+  Dry Bushes          : 0.1453
+  Ground Clutter      : 0.1020
+  Logs                : 0.0633
+  Rocks               : 0.1329
+  Landscape           : 0.5283
+  Sky                 : 0.9686

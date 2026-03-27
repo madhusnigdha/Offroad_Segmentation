@@ -1,0 +1,22 @@
+# Ignore images
+*.png
+*.jpg
+*.jpeg
+
+# Ignore dataset folders
+Offroad_Segmentation_testImages/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environments
+env/
+venv/
+
+# Ignore notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
